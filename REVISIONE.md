@@ -4,6 +4,15 @@ Il piano comprende l’[edizione standard](https://github.com/marzione00/Architt
 
 Il primo aggiornamento comprende la riscrittura dell’introduzione, esempi mirati negli altri moduli, correzioni di concordanza nelle prove e il ripristino delle transizioni del laboratorio. La revisione integrale riparte dall’introduzione per verificare anche questi interventi nel contesto.
 
+## Avanzamento
+
+**01 · Introduzione · Riesaminata nelle due edizioni.** Le quattro unità comprendono otto esercizi e introducono 15 termini. Le modifiche allineano l’ordine dei tasti alla simulazione di 0.1 e rendono esplicita la sottrazione nella previsione di 0.2. In 0.3 e 0.4 le indicazioni richiamano titoli ed etichette anche quando cambiano i colori o si usano le scene testuali. I tre indizi per la somma 6 + 7 mostrano come arrivare a 10 e completare il calcolo.
+
+- **Caso da ripetere** · In 0.2 con A = 4 e B = 3, le due sequenze danno rispettivamente (4 + 3) × 2 − 1 = 13 e 4 × 2 − 1 + 3 = 10. Nel primo programma anche 5 e 2 danno 13.
+- **Verifiche** · Per il codice comune dell’introduzione sono stati confrontati calcoli e tracce su 100 coppie di addendi, 162 configurazioni dei due programmi, 119.772 configurazioni del contatore e cinque sequenze di comandi. I controlli delle transizioni verificano il bilancio di tutte le unità in entrambe le edizioni.
+- **Controllo aggiuntivo** · In 2.4.4, con le scene testuali su uno schermo da 320 pixel, la tabella occupava più spazio della pagina. Nell’edizione ad alta leggibilità lo scorrimento è circoscritto alla descrizione. Verificati frecce da tastiera, passaggio alle scene grafiche e ridimensionamento.
+- **Copertura visiva** · In Chromium sono state aperte le cinque fasi delle 208 unità per edizione, con le impostazioni iniziali degli esperimenti. Il controllo automatico delle larghezze e della presenza dei testi non sostituisce la prova con un lettore di schermo.
+
 ## Criteri di lavoro
 
 1. Ricostruire il risultato atteso senza usare il simulatore come unica fonte. Verificare condizioni iniziali, numero di bit, arrotondamenti e unità di misura. Provare almeno un caso ordinario e uno limite per esperimento.
